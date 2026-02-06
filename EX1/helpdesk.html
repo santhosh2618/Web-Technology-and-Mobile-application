@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Help Desk Support System</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Embedded CSS -->
+    <style>
+        .map-section {
+            background-color: #d9edf7;
+        }
+
+        .info-section {
+            background-color: #fcf8e3;
+        }
+
+        .link-section {
+            background-color: #dff0d8;
+        }
+
+        iframe {
+            border: 2px solid gray;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>Online Help Desk Support System</h1>
+
+<!-- Column 1 : Map with Hotspots -->
+<div class="column map-section">
+    <h3>Help Desk Map</h3>
+
+    <img src="he.png" width="300" height="200" usemap="#helpmap">
+
+    <map name="helpmap">
+        <area shape="rect" coords="20,20,120,100" 
+              href="#technical" alt="Technical Support">
+
+        <area shape="rect" coords="150,20,250,100" 
+              href="#billing" alt="Billing Support">
+    </map>
+
+    <!-- Inline CSS -->
+    <p style="color: red;">
+        Click on the departments in the map.
+    </p>
+</div>
+
+<!-- Column 2 : Frame -->
+<div class="column info-section">
+    <h3>Department Details</h3>
+
+    <iframe name="infoframe" width="100%" height="200"
+        src="https://www.wikipedia.org/wiki/Help_desk">
+    </iframe>
+
+    <h4 id="technical">Technical Support</h4>
+    <p>Handles system errors, login issues, and technical problems.</p>
+
+    <h4 id="billing">Billing Support</h4>
+    <p>Handles payment, invoices, and refund related issues.</p>
+</div>
+
+<!-- Column 3 : Links -->
+<div class="column link-section">
+    <h3>Quick Links</h3>
+
+    <a href="https://www.google.com" target="_blank">Google</a><br><br>
+    <a href="https://www.wikipedia.org" target="_blank">Wikipedia</a><br><br>
+    <a href="#">Raise Ticket</a><br><br>
+    <a href="#">Contact Support</a>
+</div>
+
+<div class="footer">
+    © 2026 Online Help Desk System
+</div>
+
+</body>
+</html>

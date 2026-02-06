@@ -1,0 +1,24 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eef2f7;
+}
+
+h1 {
+    text-align: center;
+    color: #0b3c5d;
+}
+
+.column {
+    float: left;
+    width: 33%;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+.footer {
+    clear: both;
+    text-align: center;
+    padding: 10px;
+    background-color: #0b3c5d;
+    color: white;
+}
